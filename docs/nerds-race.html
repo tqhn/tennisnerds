@@ -6,12 +6,12 @@
     
     <!-- SEO Meta Tags -->
     <title>The Nerds Race | Herts & North London Standings</title>
-    <meta name="description" content="Track live leaderboards, accumulated circuit points, and official standings for the Tennis Nerds Race across Hertfordshire and North London.">
+    <meta name="description" content="Track the live Nerds Race leaderboard: one season-long race across Tennis Nerds leagues and open tournaments in Hertfordshire and North London.">
     <link rel="canonical" href="https://tennisnerds.org">
 
     <!-- Open Graph / Social Sharing -->
     <meta property="og:title" content="The Nerds Race | Herts & North London Standings">
-    <meta property="og:description" content="Track regional season-long standings for Herts and North London tournaments, and see who is crowned Nerds Race Champion at the end of the season.">
+    <meta property="og:description" content="One season-long race across Herts and North London leagues and open tournaments. See who is leading the Nerds Race.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://tennisnerds.org">
     
@@ -126,6 +126,26 @@
         .event-list { font-size: 0.85em; line-height: 1.5; }
         .no-data td { color: #aaa; }
 
+        /* PDF / print: just the current standings and the rules, no site chrome or year buttons */
+        @media print {
+            #header-placeholder, #footer-placeholder, .year-tabs, .history-box, .no-data { display: none !important; }
+            .league-intro { padding: 18px 20px; margin-top: 0; border-radius: 12px; }
+            .league-intro span:first-child { font-size: 2em !important; margin-bottom: 0 !important; }
+            .region-heading { margin-top: 15px; }
+            .table-container { box-shadow: none; padding: 10px; }
+            .info-section, .golden-rule { box-shadow: none; margin-bottom: 12px; padding: 16px 20px; }
+            .info-section li { margin-bottom: 5px; line-height: 1.45; }
+            .golden-rule { margin: 8px 0; padding: 10px 16px; font-size: 0.9em; }
+            main > h3 { margin-bottom: 6px; }
+            .info-section h4 { padding-bottom: 6px; margin-bottom: 8px; }
+            .golden-rule p { margin: 0; }
+            .race-table th, .race-table td { padding: 7px 10px; }
+            .race-table tr { break-inside: avoid; }
+            main > h3 { break-before: page; margin-top: 0 !important; }      /* rules start on page 2 */
+            .rules-grid { display: grid; grid-template-columns: 1fr 1fr !important; gap: 15px; }
+            a { color: inherit; text-decoration: none; }
+        }
+
         @media (max-width: 768px) {
             .rules-grid { grid-template-columns: 1fr; }
             .league-intro h2 { font-size: 2em; }
@@ -144,7 +164,7 @@
                 <h2>The Nerds Race</h2>
                 <span class="trophy-subtitle">Official Circuit Standings</span>
                 <p style="color: #78A93F; font-weight: bold; margin-top: -10px; font-size: 1.1em; letter-spacing: 0.5px;">
-                    Track your ranking across Hertfordshire & North London.
+                    One race. Herts &amp; North London. Every league and open tournament counts.
                 </p>
             </div>
 
@@ -152,17 +172,18 @@
             <div class="history-box">
                 <h4>The Journey to Commitment & Consistency</h4>
                 <p>
-                    "The Nerds Race tracks your competitive consistency across the calendar year. 
-                    Every match played in our seasonal tournaments/leagues build your total score. When the Autumn Showdown 
-                    wraps up, the player at the top of each regional table is crowned as our year-end <strong>Nerds Race Champion</strong>."
+                    "The Nerds Race tracks your competitive consistency across the season.
+                    Every match you play in our leagues and open tournaments builds your total score. When the autumn
+                    season wraps up, the player at the top of the leaderboard is crowned our year-end <strong>Nerds Race Champion</strong>."
                 </p>
             </div>
 
             <!-- NERDS_RACE_START -->
-            <div class="year-tabs"><button class="year-tab" data-year="2027">2027</button><button class="year-tab active" data-year="2026">2026</button></div>
-            <p class="updated-note">Last updated: 20 Nov 2026</p>
-            <div class="year-panel" data-year="2027">
-                <h3 class="region-heading">📍 Hertfordshire Circuit (2027 Standings)</h3>
+            <div class="year-tabs"><button class="year-tab active" data-year="2027">2027</button><button class="year-tab" data-year="2026">2026</button></div>
+            <p class="updated-note">Last updated: 21 Dec 2026</p>
+            <div class="year-panel active" data-year="2027">
+                <h3 class="region-heading">🏆 Nerds Race (2027 Standings)</h3>
+                <p class="updated-note">Hertfordshire leader: Christopher G. (30 pts) · North London leader: Antonio A. (70 pts)</p>
                 <div class="table-container">
                     <table class="race-table">
                         <thead>
@@ -176,45 +197,33 @@
                             </tr>
                         </thead>
                         <tbody>
-                        <tr class="no-data"><td class="rank-col">1</td><td class="player-col">—</td><td class="event-col">0</td><td class="event-col">—</td><td class="points-col">0</td><td class="event-col">—</td></tr>
-                        <tr class="no-data"><td class="rank-col">2</td><td class="player-col">—</td><td class="event-col">0</td><td class="event-col">—</td><td class="points-col">0</td><td class="event-col">—</td></tr>
-                        <tr class="no-data"><td class="rank-col">3</td><td class="player-col">—</td><td class="event-col">0</td><td class="event-col">—</td><td class="points-col">0</td><td class="event-col">—</td></tr>
-                        <tr class="no-data"><td class="rank-col">4</td><td class="player-col">—</td><td class="event-col">0</td><td class="event-col">—</td><td class="points-col">0</td><td class="event-col">—</td></tr>
-                        <tr class="no-data"><td class="rank-col">5</td><td class="player-col">—</td><td class="event-col">0</td><td class="event-col">—</td><td class="points-col">0</td><td class="event-col">—</td></tr>
-                        <tr class="no-data"><td class="rank-col">6</td><td class="player-col">—</td><td class="event-col">0</td><td class="event-col">—</td><td class="points-col">0</td><td class="event-col">—</td></tr>
-                        <tr class="no-data"><td class="rank-col">7</td><td class="player-col">—</td><td class="event-col">0</td><td class="event-col">—</td><td class="points-col">0</td><td class="event-col">—</td></tr>
-                        <tr class="no-data"><td class="rank-col">8</td><td class="player-col">—</td><td class="event-col">0</td><td class="event-col">—</td><td class="points-col">0</td><td class="event-col">—</td></tr>
-                        </tbody>
-                    </table>
-                </div>
-                <h3 class="region-heading">📍 North London Circuit (2027 Standings)</h3>
-                <div class="table-container">
-                    <table class="race-table">
-                        <thead>
-                            <tr>
-                                <th style="text-align: center;">Rank</th>
-                                <th>Player</th>
-                                <th style="text-align: center;">Tournaments Played</th>
-                                <th style="text-align: center;">Current Event</th>
-                                <th>Live Points</th>
-                                <th style="text-align: center;">Next / Max Points</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                        <tr><td class="rank-col">1</td><td class="player-col">Antonio A.</td><td class="event-col">1</td><td class="event-col"><div class="event-list">Tennis Nerds Winter Slam</div></td><td class="points-col">30</td><td class="event-col">50 / 90</td></tr>
-                        <tr><td class="rank-col">2</td><td class="player-col">Belal B.</td><td class="event-col">1</td><td class="event-col"><div class="event-list">Tennis Nerds Winter Slam</div></td><td class="points-col">30</td><td class="event-col">50 / 90</td></tr>
-                        <tr><td class="rank-col">3</td><td class="player-col">Viv P.</td><td class="event-col">1</td><td class="event-col"><div class="event-list">Tennis Nerds Winter Slam</div></td><td class="points-col">30</td><td class="event-col">50 / 90</td></tr>
-                        <tr><td class="rank-col">4</td><td class="player-col">James W.</td><td class="event-col">1</td><td class="event-col"><div class="event-list">Tennis Nerds Winter Slam</div></td><td class="points-col">10</td><td class="event-col">30 / 90</td></tr>
-                        <tr><td class="rank-col">5</td><td class="player-col">Joe P.</td><td class="event-col">1</td><td class="event-col"><div class="event-list">Tennis Nerds Winter Slam</div></td><td class="points-col">10</td><td class="event-col">30 / 90</td></tr>
-                        <tr><td class="rank-col">6</td><td class="player-col">Mohit P.</td><td class="event-col">1</td><td class="event-col"><div class="event-list">Tennis Nerds Winter Slam</div></td><td class="points-col">10</td><td class="event-col">30 / 70</td></tr>
-                        <tr><td class="rank-col">7</td><td class="player-col">Piero G.</td><td class="event-col">1</td><td class="event-col"><div class="event-list">Tennis Nerds Winter Slam</div></td><td class="points-col">10</td><td class="event-col">30 / 90</td></tr>
-                        <tr><td class="rank-col">8</td><td class="player-col">Ray W.</td><td class="event-col">1</td><td class="event-col"><div class="event-list">Tennis Nerds Winter Slam</div></td><td class="points-col">10</td><td class="event-col">30 / 50</td></tr>
+                        <tr><td class="rank-col">1</td><td class="player-col">Antonio A. <span class="region-tag" style="font-size:0.75em;opacity:0.7;white-space:nowrap;">Highgate</span></td><td class="event-col">1</td><td class="event-col"><div class="event-list">Tennis Nerds Winter Slam</div></td><td class="points-col">70</td><td class="event-col">90 / 100</td></tr>
+                        <tr><td class="rank-col">2</td><td class="player-col">Viv P. <span class="region-tag" style="font-size:0.75em;opacity:0.7;white-space:nowrap;">Wayfarers</span></td><td class="event-col">1</td><td class="event-col"><div class="event-list">Tennis Nerds Winter Slam</div></td><td class="points-col">50</td><td class="event-col">70 / 100</td></tr>
+                        <tr><td class="rank-col">3</td><td class="player-col">Belal B. <span class="region-tag" style="font-size:0.75em;opacity:0.7;white-space:nowrap;">Barnet Parks Tennis</span></td><td class="event-col">1</td><td class="event-col"><div class="event-list">Tennis Nerds Winter Slam</div></td><td class="points-col">50</td><td class="event-col">70 / 100</td></tr>
+                        <tr><td class="rank-col">4</td><td class="player-col">Christopher G. <span class="region-tag" style="font-size:0.75em;opacity:0.7;white-space:nowrap;">Gosling</span></td><td class="event-col">1</td><td class="event-col"><div class="event-list">Tennis Nerds Winter Slam</div></td><td class="points-col">30</td><td class="event-col">50 / 130</td></tr>
+                        <tr><td class="rank-col">5</td><td class="player-col">Malachi L. <span class="region-tag" style="font-size:0.75em;opacity:0.7;white-space:nowrap;">Letchworth</span></td><td class="event-col">1</td><td class="event-col"><div class="event-list">Tennis Nerds Winter Slam</div></td><td class="points-col">30</td><td class="event-col">50 / 130</td></tr>
+                        <tr><td class="rank-col">6</td><td class="player-col">Mohit P.</td><td class="event-col">2</td><td class="event-col"><div class="event-list">Tennis Nerds Winter Slam<br>Tennis Nerds Winter Slam</div></td><td class="points-col">20</td><td class="event-col">60 / 230</td></tr>
+                        <tr><td class="rank-col">7</td><td class="player-col">Piero G. <span class="region-tag" style="font-size:0.75em;opacity:0.7;white-space:nowrap;">Greenwood Park</span></td><td class="event-col">2</td><td class="event-col"><div class="event-list">Tennis Nerds Winter Slam<br>Tennis Nerds Winter Slam</div></td><td class="points-col">20</td><td class="event-col">60 / 230</td></tr>
+                        <tr><td class="rank-col">8</td><td class="player-col">Tariq H. <span class="region-tag" style="font-size:0.75em;opacity:0.7;white-space:nowrap;">Digswell</span></td><td class="event-col">2</td><td class="event-col"><div class="event-list">Tennis Nerds Winter Slam<br>Tennis Nerds Winter Slam</div></td><td class="points-col">20</td><td class="event-col">60 / 210</td></tr>
+                        <tr><td class="rank-col">9</td><td class="player-col">Benn A. <span class="region-tag" style="font-size:0.75em;opacity:0.7;white-space:nowrap;">Weston</span></td><td class="event-col">1</td><td class="event-col"><div class="event-list">Tennis Nerds Winter Slam</div></td><td class="points-col">10</td><td class="event-col">30 / 110</td></tr>
+                        <tr><td class="rank-col">10</td><td class="player-col">Henry B. <span class="region-tag" style="font-size:0.75em;opacity:0.7;white-space:nowrap;">Shephalbury Park Tennis</span></td><td class="event-col">1</td><td class="event-col"><div class="event-list">Tennis Nerds Winter Slam</div></td><td class="points-col">10</td><td class="event-col">30 / 130</td></tr>
+                        <tr><td class="rank-col">11</td><td class="player-col">James W.</td><td class="event-col">1</td><td class="event-col"><div class="event-list">Tennis Nerds Winter Slam</div></td><td class="points-col">10</td><td class="event-col">30 / 100</td></tr>
+                        <tr><td class="rank-col">12</td><td class="player-col">Joe P.</td><td class="event-col">1</td><td class="event-col"><div class="event-list">Tennis Nerds Winter Slam</div></td><td class="points-col">10</td><td class="event-col">30 / 100</td></tr>
+                        <tr><td class="rank-col">13</td><td class="player-col">Ray W.</td><td class="event-col">1</td><td class="event-col"><div class="event-list">Tennis Nerds Winter Slam</div></td><td class="points-col">10</td><td class="event-col">30 / 100</td></tr>
+                        <tr><td class="rank-col">14</td><td class="player-col">Takudzwa P.</td><td class="event-col">1</td><td class="event-col"><div class="event-list">Tennis Nerds Winter Slam</div></td><td class="points-col">10</td><td class="event-col">30 / 100</td></tr>
+                        <tr class="no-data"><td class="rank-col">15</td><td class="player-col">—</td><td class="event-col">0</td><td class="event-col">—</td><td class="points-col">0</td><td class="event-col">—</td></tr>
+                        <tr class="no-data"><td class="rank-col">16</td><td class="player-col">—</td><td class="event-col">0</td><td class="event-col">—</td><td class="points-col">0</td><td class="event-col">—</td></tr>
+                        <tr class="no-data"><td class="rank-col">17</td><td class="player-col">—</td><td class="event-col">0</td><td class="event-col">—</td><td class="points-col">0</td><td class="event-col">—</td></tr>
+                        <tr class="no-data"><td class="rank-col">18</td><td class="player-col">—</td><td class="event-col">0</td><td class="event-col">—</td><td class="points-col">0</td><td class="event-col">—</td></tr>
+                        <tr class="no-data"><td class="rank-col">19</td><td class="player-col">—</td><td class="event-col">0</td><td class="event-col">—</td><td class="points-col">0</td><td class="event-col">—</td></tr>
+                        <tr class="no-data"><td class="rank-col">20</td><td class="player-col">—</td><td class="event-col">0</td><td class="event-col">—</td><td class="points-col">0</td><td class="event-col">—</td></tr>
                         </tbody>
                     </table>
                 </div>
             </div>
-            <div class="year-panel active" data-year="2026">
-                <h3 class="region-heading">📍 Hertfordshire Circuit (2026 Standings)</h3>
+            <div class="year-panel" data-year="2026">
+                <h3 class="region-heading">🏆 Nerds Race (2026 Standings)</h3>
+                <p class="updated-note">Hertfordshire leader: Tim H. (265 pts) · North London leader: Tariq H. (90 pts)</p>
                 <div class="table-container">
                     <table class="race-table">
                         <thead>
@@ -228,39 +237,26 @@
                             </tr>
                         </thead>
                         <tbody>
-                        <tr><td class="rank-col">1</td><td class="player-col">Tim H.</td><td class="event-col">2</td><td class="event-col"><div class="event-list">Tennis Nerds Autumn Showdown</div></td><td class="points-col">265</td><td class="event-col">265 / 265</td></tr>
-                        <tr><td class="rank-col">2</td><td class="player-col">Malachi L.</td><td class="event-col">2</td><td class="event-col"><div class="event-list">Tennis Nerds Autumn Showdown</div></td><td class="points-col">175</td><td class="event-col">185 / 185</td></tr>
-                        <tr><td class="rank-col">3</td><td class="player-col">Christopher G.</td><td class="event-col">3</td><td class="event-col"><div class="event-list">DTC Box League<br>Tennis Nerds Autumn Showdown</div></td><td class="points-col">160</td><td class="event-col">190 / 300</td></tr>
+                        <tr><td class="rank-col">1</td><td class="player-col">Tim H. <span class="region-tag" style="font-size:0.75em;opacity:0.7;white-space:nowrap;">Shephalbury Park Tennis</span></td><td class="event-col">2</td><td class="event-col">—</td><td class="points-col">265</td><td class="event-col">—</td></tr>
+                        <tr><td class="rank-col">2</td><td class="player-col">Malachi L. <span class="region-tag" style="font-size:0.75em;opacity:0.7;white-space:nowrap;">Letchworth</span></td><td class="event-col">2</td><td class="event-col">—</td><td class="points-col">185</td><td class="event-col">—</td></tr>
+                        <tr><td class="rank-col">3</td><td class="player-col">Christopher G. <span class="region-tag" style="font-size:0.75em;opacity:0.7;white-space:nowrap;">Gosling</span></td><td class="event-col">3</td><td class="event-col">—</td><td class="points-col">160</td><td class="event-col">—</td></tr>
                         <tr><td class="rank-col">4</td><td class="player-col">Andrew W.</td><td class="event-col">1</td><td class="event-col">—</td><td class="points-col">115</td><td class="event-col">—</td></tr>
-                        <tr><td class="rank-col">5</td><td class="player-col">Henry B.</td><td class="event-col">2</td><td class="event-col">—</td><td class="points-col">115</td><td class="event-col">—</td></tr>
+                        <tr><td class="rank-col">5</td><td class="player-col">Henry B. <span class="region-tag" style="font-size:0.75em;opacity:0.7;white-space:nowrap;">Shephalbury Park Tennis</span></td><td class="event-col">2</td><td class="event-col">—</td><td class="points-col">115</td><td class="event-col">—</td></tr>
                         <tr><td class="rank-col">6</td><td class="player-col">Kristof P.</td><td class="event-col">1</td><td class="event-col">—</td><td class="points-col">105</td><td class="event-col">—</td></tr>
-                        <tr><td class="rank-col">7</td><td class="player-col">Benn A.</td><td class="event-col">2</td><td class="event-col">—</td><td class="points-col">105</td><td class="event-col">—</td></tr>
-                        <tr><td class="rank-col">8</td><td class="player-col">Tariq H.</td><td class="event-col">3</td><td class="event-col"><div class="event-list">DTC Box League<br>Tennis Nerds Autumn Showdown</div></td><td class="points-col">90</td><td class="event-col">120 / 190</td></tr>
-                        </tbody>
-                    </table>
-                </div>
-                <h3 class="region-heading">📍 North London Circuit (2026 Standings)</h3>
-                <div class="table-container">
-                    <table class="race-table">
-                        <thead>
-                            <tr>
-                                <th style="text-align: center;">Rank</th>
-                                <th>Player</th>
-                                <th style="text-align: center;">Tournaments Played</th>
-                                <th style="text-align: center;">Current Event</th>
-                                <th>Live Points</th>
-                                <th style="text-align: center;">Next / Max Points</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                        <tr><td class="rank-col">1</td><td class="player-col">Piero G.</td><td class="event-col">1</td><td class="event-col">—</td><td class="points-col">15</td><td class="event-col">—</td></tr>
-                        <tr><td class="rank-col">2</td><td class="player-col">Lavender T.</td><td class="event-col">1</td><td class="event-col">—</td><td class="points-col">5</td><td class="event-col">—</td></tr>
-                        <tr><td class="rank-col">3</td><td class="player-col">Ray W.</td><td class="event-col">1</td><td class="event-col">—</td><td class="points-col">5</td><td class="event-col">—</td></tr>
-                        <tr><td class="rank-col">4</td><td class="player-col">Tariq H.</td><td class="event-col">1</td><td class="event-col">—</td><td class="points-col">5</td><td class="event-col">—</td></tr>
-                        <tr class="no-data"><td class="rank-col">5</td><td class="player-col">—</td><td class="event-col">0</td><td class="event-col">—</td><td class="points-col">0</td><td class="event-col">—</td></tr>
-                        <tr class="no-data"><td class="rank-col">6</td><td class="player-col">—</td><td class="event-col">0</td><td class="event-col">—</td><td class="points-col">0</td><td class="event-col">—</td></tr>
-                        <tr class="no-data"><td class="rank-col">7</td><td class="player-col">—</td><td class="event-col">0</td><td class="event-col">—</td><td class="points-col">0</td><td class="event-col">—</td></tr>
-                        <tr class="no-data"><td class="rank-col">8</td><td class="player-col">—</td><td class="event-col">0</td><td class="event-col">—</td><td class="points-col">0</td><td class="event-col">—</td></tr>
+                        <tr><td class="rank-col">7</td><td class="player-col">Benn A. <span class="region-tag" style="font-size:0.75em;opacity:0.7;white-space:nowrap;">Weston</span></td><td class="event-col">2</td><td class="event-col">—</td><td class="points-col">105</td><td class="event-col">—</td></tr>
+                        <tr><td class="rank-col">8</td><td class="player-col">Tariq H. <span class="region-tag" style="font-size:0.75em;opacity:0.7;white-space:nowrap;">Digswell</span></td><td class="event-col">3</td><td class="event-col">—</td><td class="points-col">90</td><td class="event-col">—</td></tr>
+                        <tr><td class="rank-col">9</td><td class="player-col">Piero G. <span class="region-tag" style="font-size:0.75em;opacity:0.7;white-space:nowrap;">Greenwood Park</span></td><td class="event-col">3</td><td class="event-col">—</td><td class="points-col">60</td><td class="event-col">—</td></tr>
+                        <tr><td class="rank-col">10</td><td class="player-col">Maddy B.</td><td class="event-col">1</td><td class="event-col">—</td><td class="points-col">55</td><td class="event-col">—</td></tr>
+                        <tr><td class="rank-col">11</td><td class="player-col">William F.</td><td class="event-col">1</td><td class="event-col">—</td><td class="points-col">45</td><td class="event-col">—</td></tr>
+                        <tr><td class="rank-col">12</td><td class="player-col">Ray B.</td><td class="event-col">1</td><td class="event-col">—</td><td class="points-col">30</td><td class="event-col">—</td></tr>
+                        <tr><td class="rank-col">13</td><td class="player-col">Andrew G.</td><td class="event-col">1</td><td class="event-col">—</td><td class="points-col">25</td><td class="event-col">—</td></tr>
+                        <tr><td class="rank-col">14</td><td class="player-col">Guy W.</td><td class="event-col">1</td><td class="event-col">—</td><td class="points-col">25</td><td class="event-col">—</td></tr>
+                        <tr><td class="rank-col">15</td><td class="player-col">Daniel L. <span class="region-tag" style="font-size:0.75em;opacity:0.7;white-space:nowrap;">Hoddesdon</span></td><td class="event-col">1</td><td class="event-col">—</td><td class="points-col">25</td><td class="event-col">—</td></tr>
+                        <tr><td class="rank-col">16</td><td class="player-col">Saviour M.</td><td class="event-col">1</td><td class="event-col">—</td><td class="points-col">15</td><td class="event-col">—</td></tr>
+                        <tr><td class="rank-col">17</td><td class="player-col">Krzysztof S.</td><td class="event-col">1</td><td class="event-col">—</td><td class="points-col">15</td><td class="event-col">—</td></tr>
+                        <tr><td class="rank-col">18</td><td class="player-col">Anuj G.</td><td class="event-col">1</td><td class="event-col">—</td><td class="points-col">15</td><td class="event-col">—</td></tr>
+                        <tr><td class="rank-col">19</td><td class="player-col">Gabriel M.</td><td class="event-col">1</td><td class="event-col">—</td><td class="points-col">5</td><td class="event-col">—</td></tr>
+                        <tr><td class="rank-col">20</td><td class="player-col">Lavender T.</td><td class="event-col">1</td><td class="event-col">—</td><td class="points-col">5</td><td class="event-col">—</td></tr>
                         </tbody>
                     </table>
                 </div>
@@ -274,12 +270,15 @@
                 <div class="info-section">
                     <h4>How Points Are Allocated</h4>
                     <ul>
-                        <li><strong>Tournament Champion:</strong> 100 Points</li>
-                        <li><strong>Tournament Runner-Up:</strong> 80 Points</li>
+                        <li><strong>Champion:</strong> 100 Points</li>
+                        <li><strong>Runner-Up:</strong> 80 Points</li>
                         <li><strong>Semi-Finalists:</strong> 60 Points</li>
                         <li><strong>Quarter-Finalists:</strong> 40 Points</li>
-                        <li><strong>Round of 16 / Group Stage Wins:</strong> 20 Points</li>
-                        <li><strong>Tournament Appearance / Round of 32+:</strong> 10 Points</li>
+                        <li><strong>Round of 16:</strong> 20 Points</li>
+                        <li><strong>Appearance / Round of 32+:</strong> 10 Points</li>
+                        <li><strong>League groups &amp; round robins:</strong> 10 Points for taking part + 20 Points for every win. If you also reach the knockout stage, you get whichever total is higher.</li>
+                        <li><strong>Consolation draws:</strong> a bonus on top of your main-draw points: +10 for the consolation winner, +5 for the runner-up.</li>
+                        <li><strong>Extra rated matches:</strong> count for your rating, not for Race points.</li>
                     </ul>
 
                     <p style="margin-top: 15px; font-size: 0.9em; color: #555; line-height: 1.5; border-top: 1px dashed #ddd; padding-top: 10px;">
@@ -291,21 +290,32 @@
                 <div class="info-section">
                     <h4>The Nerds Race Champion</h4>
                     <p style="line-height: 1.6; color: #444;">
-                        There is no separate finals event. The season ends with the <strong>Autumn Showdown</strong>, and once it is complete the player leading each regional table is crowned <strong>Nerds Race Champion</strong> for that region.
+                        The season ends with the <strong>autumn leagues</strong>. Once they are complete, the player at the top of the leaderboard is crowned <strong>Nerds Race Champion</strong>.
                     </p>
                     <p style="line-height: 1.6; color: #444; margin-top: 10px;">
-                        Every match you play across the season counts towards your total, so the title is decided purely by the Nerds Race leaderboard, rewarding year-long commitment and consistency.
+                        The title is decided purely by Race points, rewarding year-long commitment and consistency. The top players will be invited to the <strong>Nerds Race Finals</strong> in early December, a separate title that doesn't add Race points.
                     </p>
                 </div>
             </div>
 
+            <!-- What Counts -->
+            <div class="info-section">
+                <h4>What Counts</h4>
+                <ul>
+                    <li><strong>One race for everyone:</strong> a single leaderboard for all players.</li>
+                    <li><strong>Regional leagues:</strong> Tennis Nerds League (Herts and North London). If you play both in the same season, your better league result counts.</li>
+                    <li><strong>Open tournaments:</strong> Digswell Singles Tour, Christmas Open and future open events are open to all players, and everyone earns points.</li>
+                    <li><strong>Race year:</strong> an event counts towards the year it finishes. For example, the winter leagues and the Christmas Open count towards 2027.</li>
+                </ul>
+            </div>
+
             <!-- Tie-Breaker Rule Banner -->
             <div class="golden-rule">
-                <p><strong>🛡 Tie-Breaker Rule:</strong> In the event of a tie, the player with the most wins in the season will be ranked higher.</p>
+                <p><strong>🛡 Tie-Breaker Rule:</strong> In the event of a tie, the player with the higher match-win percentage in the season is ranked higher, then the player who has played more events.</p>
             </div>
 
             <p class="updated-note privacy-note">
-                <strong>The Nerds Race</strong> is our own points system, not an LTA ranking. Points are based on Hertfordshire and North London competitions organized by tennisnerds. Questions or want your name taken off for any reason? <a href="mailto:tennisnerds@icloud.com">Email us</a> or see our <a href="https://www.tennisnerds.org/privacy_policy.html">privacy policy</a>.
+                <strong>The Nerds Race</strong> is our own points system, not an LTA ranking. Points are based on Hertfordshire and North London leagues and open tournaments organised by Tennis Nerds. Questions or want your name taken off for any reason? <a href="mailto:tennisnerds@icloud.com">Email me</a> 
             </p>
 
 
